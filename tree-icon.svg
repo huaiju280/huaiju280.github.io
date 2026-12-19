@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#16382a"/>
+      <stop offset="100%" stop-color="#07140f"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="48" fill="url(#bg)"/>
+  <!-- star -->
+  <path d="M128 22 l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="#ffd94d"/>
+  <!-- tree layers -->
+  <path d="M128 58 L78 116 H178 Z" fill="#2f9e57"/>
+  <path d="M128 88 L62 150 H194 Z" fill="#278a4a"/>
+  <path d="M128 118 L48 186 H208 Z" fill="#1f753d"/>
+  <!-- trunk -->
+  <rect x="116" y="184" width="24" height="26" rx="4" fill="#7a4a24"/>
+  <!-- ornaments -->
+  <circle cx="104" cy="112" r="7" fill="#ff5d73"/>
+  <circle cx="150" cy="128" r="7" fill="#ffd94d"/>
+  <circle cx="92" cy="156" r="7" fill="#6cc7ff"/>
+  <circle cx="158" cy="164" r="7" fill="#ff5d73"/>
+  <circle cx="128" cy="146" r="7" fill="#ffd94d"/>
+</svg>
