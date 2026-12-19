@@ -26,21 +26,29 @@ christmas-tree-v17.6/
 └── vendor/               # Three.js 与 MediaPipe WASM 运行时
 ```
 
+## 在线访问
+
+https://huaiju280.github.io/
+
 ## 本地预览
 
 任意静态服务器均可，例如：
 
 ```bash
 python3 -m http.server 8000
-# 浏览器打开 http://127.0.0.1:8000/christmas-tree-v17.6/
+# 浏览器打开 http://127.0.0.1:8000/
 ```
 
 > 说明：手势模型与 WASM 运行时随仓库一起托管，首次打开需要加载约 30MB 资源，之后走浏览器缓存。
 
 ## GitHub Pages 部署
 
-1. 在 GitHub 新建仓库 `christmas-tree-v17.6`，把本目录内容推送到仓库根分支。
+本项目的运行库 / WASM / 模型路径按站点根目录（绝对路径）引用，因此需部署为 GitHub 主页仓库：
+
+1. 新建仓库，命名为 `<用户名>.github.io`（本仓库为 `huaiju280.github.io`），把本目录内容推送到 `main` 分支根目录。
 2. 仓库 **Settings → Pages**，Source 选择主分支（`main` / `root`），保存。
-3. 等待站点发布后，通过 Pages 给出的地址访问。
+3. 等待站点发布后通过 `https://<用户名>.github.io/` 访问。
+
+> 注意：不要发布到带子路径的普通仓库（如 `<用户名>.github.io/<repo>/`），否则根绝对路径的运行库、WASM 与模型会错位 404。
 
 仓库已包含 `.nojekyll`，确保 GitHub Pages 不启用 Jekyll 处理，原生静态资源可直接访问。
